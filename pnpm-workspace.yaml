@@ -16,5 +16,8 @@ overrides:
   ws: 8.23.1
   # svgo 4.1.0 pins css-what ^7, below the 8.1.0 fix for three moderates. Drop once it moves.
   css-what: 8.1.0
+  # svgo 4.1.0 asks for css-select ^6, whose domutils 3 has six advisories (two high) fixed in
+  # domutils 4.1. css-select 7 depends on it. Drop once svgo moves to css-select 7.
+  css-select: 7.0.0
   # Rolldown's wasm binding drags in emnapi 2.0.0-beta.2; astro2tsx crashes on that runtime.
   "@napi-rs/wasm-runtime@1.2.4>@emnapi/runtime": 1.11.3
